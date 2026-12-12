@@ -16,10 +16,14 @@ const USER_ID = "ก้อง";
 const list = document.querySelector("#equipment-list");
 const summary = document.querySelector("#summary");
 const message = document.querySelector("#message");
+const addForm = document.querySelector("#add-form");
+
+
 if (!(list instanceof HTMLUListElement)) throw new Error("ไม่พบ <ul id=\"equipment-list\">");
 if (!(summary instanceof HTMLParagraphElement)) throw new Error("ไม่พบ <p id=\"summary\">");
 if (!(message instanceof HTMLParagraphElement)) throw new Error("ไม่พบ <p id=\"message\">");
-// CP6: หา #add-form (HTMLFormElement) และ #new-name (HTMLInputElement) แบบเดียวกัน
+if (!(addForm instanceof HTMLFormElement)) throw new Error("ไม่พบ <form id=\"add-form\">");
+
 
 // ---------- state ----------
 // ข้อมูลอยู่ที่ตัวแปรนี้ที่เดียว หน้าจอวาดจากตัวแปรนี้
